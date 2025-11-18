@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repaso</title>
+</head>
+<body>
+    <h1>
+        Envío de datos
+    </h1>
+    <form
+        action="envio-datos.php"
+        method="post"
+    >
+        <input
+            id="input-nombre"
+            type="text"
+            name="nombre"
+        >
+        <input
+            id="input-apellidos"
+            type="text"
+            name="apellidos"
+        >
+        <textarea
+            id="input-mensaje"
+            name="mensaje"
+            placeholder="Escribe tu mensaje"
+        ></textarea>
+
+        <input
+            id="boton-enviar"
+            type="submit" 
+            value="Enviar datos"
+        >
+    </form>
+    <script src="script/main.js"></script>
+</body>
+</html>
